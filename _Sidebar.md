@@ -1,0 +1,2 @@
+Home
+Quick View
