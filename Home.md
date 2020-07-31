@@ -4,7 +4,7 @@
 
 Click a link below to learn what each tab of data means!
 
-- Quick View
+- [Quick View](https://github.com/GothamGamer117/2020Scouting/wiki/Quick-View#quick-view)
 - Match Data
 - Score Trends
 - Power Cells
